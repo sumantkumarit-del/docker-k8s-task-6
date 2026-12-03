@@ -4,7 +4,7 @@ const app = express();
 const PORT = 3000;
 
 app.get('/', (req, res) => {
-    res.send('Welcome to Node.js Kubernetes Application!');
+    res.send('Welcome to Node.js Kubernetes Application - Version 2!');
 });
 
 app.get('/health', (req, res) => {
